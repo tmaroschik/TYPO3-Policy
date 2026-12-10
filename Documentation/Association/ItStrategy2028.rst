@@ -11,7 +11,9 @@ TYPO3 Association IT Strategy 2028
 
 This strategy balances highly available global services with protecting volunteers from operational burnout. It outlines the technical, financial, and operational framework for the TYPO3 Association's infrastructure and tooling.
 
-Guiding principles
+..  _t3a-it-strategy-2028-principles:
+
+Guiding Principles
 ==================
 
 Volunteer bandwidth is our most critical resource. Volunteers provide domain expertise for application configuration, upgrades, and community enablement. They are not expected to act as 24/7 on-call firefighters or sysadmins for commodity services or public production origins.
@@ -22,7 +24,9 @@ Tooling and infrastructure must provide equitable, high-performance access for c
 
 Digital sovereignty is defined by open-source software and open standards, data ownership within European or Swiss jurisdictions, control of the identity layer, and the ability to switch providers freely. It does not require owning physical hardware or operating every service in-house.
 
-Operating model
+..  _t3a-it-strategy-2028-operating-model:
+
+Operating Model
 ===============
 
 To protect volunteer bandwidth, we divide our services into three categories running on one shared foundation:
@@ -79,7 +83,9 @@ Public Platforms are a separate class because they are not replaceable by generi
 
 Every new or existing service is assigned to exactly one category before procurement or deployment. If a service does not clearly fit, it is classified by its audience and impact: public-facing and ecosystem-critical services are Public Platforms; contributor-facing TYPO3-specific tooling is Core IP; everything else is Commodity IT.
 
-Service level agreements (SLAs) and incident response
+..  _t3a-it-strategy-2028-sla:
+
+Service Level Agreements (SLAs) and Incident Response
 =====================================================
 
 Stable services let contributors participate at any hour.
@@ -92,7 +98,9 @@ All critical self-hosted and operator-run services must have clear runbooks. The
 
 If a high SLA cannot be guaranteed internally or via a NOC overlay for a critical tool, the service will migrate to a paid external managed service or SaaS.
 
-Sovereign identity
+..  _t3a-it-strategy-2028-identity:
+
+Sovereign Identity
 ==================
 
 We retain control over access and contributor identities by owning the security perimeter, even when using third-party SaaS.
@@ -105,7 +113,9 @@ Contracted operators of Public Platforms and the Shared Foundation receive acces
 
 Domains are the foundation of the TYPO3 brand and of every service in this strategy. All Association domains will move to a registrar account that the Association maintains itself, such as INWX or CentralNic. The Association is the registered holder of every domain, access to the registrar account is restricted to named Association roles with at least two authorized holders, and registry lock is used for critical domains where the registry supports it. Hosters, operators, and agencies manage DNS records only, never domain ownership.
 
-Global reach and performance equity
+..  _t3a-it-strategy-2028-global-reach:
+
+Global Reach and Performance Equity
 ===================================
 
 The TYPO3 Association serves a worldwide community. Our architecture and tooling must ensure equivalent performance and equitable participation across all geographies.
@@ -114,7 +124,9 @@ Infrastructure for Public Platforms and contributor tools is deployed and cached
 
 Tooling selection prioritizes asynchronous workflows, transparent decision-making, and searchable project history so that contributors in any time zone can participate equally without requiring real-time presence.
 
-Financial and procurement strategy
+..  _t3a-it-strategy-2028-financial:
+
+Financial and Procurement Strategy
 ==================================
 
 The IT budget must be used efficiently, focusing on the return on investment of every decision and its impact on annual recurring costs.
@@ -127,7 +139,9 @@ The IT budget is planned and reported per category (Commodity IT, Public Platfor
 
 Procurement of NOC and platform operators follows transparent selection criteria and conflict-of-interest rules whenever sponsors, members or agencies bid on contracts.
 
-Vendor mobility and exit strategy
+..  _t3a-it-strategy-2028-exit-strategy:
+
+Vendor Mobility and Exit Strategy
 =================================
 
 The Association must be able to leave a vendor at any time.
@@ -140,7 +154,9 @@ Public Platforms and the Shared Foundation are defined in IaC owned by the Assoc
 
 Once a year, the ecosystem unit conducts a migration drill, such as practicing a transition from Google Workspace to Nextcloud or moving a Public Platform to a different hosting provider. This proves the Association is not permanently locked into its current SaaS providers, hosters, or operators. A formal exit readiness audit is performed annually to evaluate vendor lock-in risks, data portability compliance, and migration documentation.
 
-Security, supply chain, and compliance
+..  _t3a-it-strategy-2028-security:
+
+Security, Supply Chain, and Compliance
 ======================================
 
 TYPO3 infrastructure builds, signs, and distributes software consumed by tens of thousands of production installations worldwide. Protecting the software supply chain carries the same priority as keeping services online.
@@ -153,7 +169,9 @@ Infrastructure and contributor tooling support the Association's legal obligatio
 
 Third-party SaaS platforms and AI-assisted contributor tools must contractually exclude Association communications, private repositories, and embargoed security advisories from model training.
 
-Governance, service lifecycle, and transition
+..  _t3a-it-strategy-2028-governance:
+
+Governance, Service Lifecycle, and Transition
 =============================================
 
 Every service adopted by TYPO3 Units or committees must pass architectural review by the Ecosystem Unit before procurement or deployment, while the Board holds budget and strategic oversight. Each approved tool receives an operating category, integrates with the central identity provider, and uses Association-owned domains and backup policies. Unvetted SaaS accounts or standalone servers operating outside Association SSO and governance (Shadow IT) are not permitted.
